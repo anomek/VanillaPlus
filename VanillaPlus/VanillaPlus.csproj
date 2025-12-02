@@ -5,10 +5,10 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <ProjectReference Include="..\KamiToolKit\KamiToolKit.csproj"/>
+        <ProjectReference Include="..\KamiToolKit\KamiToolKit.csproj" />
     </ItemGroup>
 
     <ItemGroup>
-        <Content Include="Assets\**\*.png" CopyToOutputDirectory="Always"/>
+        <Content Include="Assets\**\*.png" CopyToOutputDirectory="Always" />
     </ItemGroup>
 </Project>

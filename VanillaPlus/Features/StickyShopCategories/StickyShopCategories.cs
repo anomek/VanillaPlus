@@ -41,7 +41,8 @@ public unsafe class StickyShopCategories : GameModification {
         if (config.ShopConfigs.TryGetValue(shopId, out var currentShopConfig)) {
             var categoryDropDown = GetCategoryDropDown(args);
             categoryDropDown->SelectItem(currentShopConfig.Category);
-
+            
+            
             var agentInterface = AgentModule.Instance()->GetAgentByInternalId(AgentId.InclusionShop);
             agentInterface->SendCommand(1, [12, currentShopConfig.Category]);
             agentInterface->SendCommand(1, [13, currentShopConfig.SubCategory]);
